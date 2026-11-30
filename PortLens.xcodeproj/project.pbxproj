@@ -1,0 +1,278 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		F45FF1CFE73352D744DA23E8 /* main.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = CF4BB7B0C75DFABFD1209459 /* main.swift */;
+		};
+		CF4BB7B0C75DFABFD1209459 /* main.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = main.swift;
+			sourceTree = "<group>";
+		};
+		14C7688237F75539EA61AC53 /* Core.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 598F79C02DF9F67E570D681F /* Core.swift */;
+		};
+		598F79C02DF9F67E570D681F /* Core.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Core.swift;
+			sourceTree = "<group>";
+		};
+		1708DC3AB74DDD1AC7313F74 /* Interface.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = AAB0F704235FD8C82719A471 /* Interface.swift */;
+		};
+		AAB0F704235FD8C82719A471 /* Interface.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Interface.swift;
+			sourceTree = "<group>";
+		};
+		5FB38FE178F088FD087E4701 /* Tests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 8106062A30866AEF5504C968 /* Tests.swift */;
+		};
+		8106062A30866AEF5504C968 /* Tests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Tests.swift;
+			sourceTree = "<group>";
+		};
+		CEB4C0D50A9C80C9E9BD66EB /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		1F3792DA32A6D6CF66E9C3D6 /* README.md */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = net.daringfireball.markdown;
+			path = README.md;
+			sourceTree = "<group>";
+		};
+		3F4812092ED1AA4F2EAD6DF8 /* build.sh */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.script.sh;
+			path = build.sh;
+			sourceTree = "<group>";
+		};
+		A8792157CB4F27FB949C035F /* PortLens.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = PortLens.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		CFFD01A5A12A78F7056A8DFF /* AppKit.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = AppKit.framework;
+			path = System/Library/Frameworks/AppKit.framework;
+			sourceTree = SDKROOT;
+		};
+		0218F26F92625C40AE68CF2F /* AppKit.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = CFFD01A5A12A78F7056A8DFF /* AppKit.framework */;
+		};
+		4BF2AF2ECA15D4DB5C0D4A3D /* SwiftUI.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = SwiftUI.framework;
+			path = System/Library/Frameworks/SwiftUI.framework;
+			sourceTree = SDKROOT;
+		};
+		3B8C7A3E782C86F51DC7EA86 /* SwiftUI.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 4BF2AF2ECA15D4DB5C0D4A3D /* SwiftUI.framework */;
+		};
+		8DEBBF7668F732AFF124FD72 /* PortLens */ = {
+			isa = PBXGroup;
+			children = (
+				C490E01D86CDEDBE2B316743 /* Source */,
+				CEB4C0D50A9C80C9E9BD66EB /* Info.plist */,
+				1F3792DA32A6D6CF66E9C3D6 /* README.md */,
+				3F4812092ED1AA4F2EAD6DF8 /* build.sh */,
+				CCE7432D04C9D2CD7445CBFF /* Frameworks */,
+				790D92D7546564BD63D7CABE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C490E01D86CDEDBE2B316743 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				CF4BB7B0C75DFABFD1209459 /* main.swift */,
+				598F79C02DF9F67E570D681F /* Core.swift */,
+				AAB0F704235FD8C82719A471 /* Interface.swift */,
+				8106062A30866AEF5504C968 /* Tests.swift */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		CCE7432D04C9D2CD7445CBFF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CFFD01A5A12A78F7056A8DFF /* AppKit.framework */,
+				4BF2AF2ECA15D4DB5C0D4A3D /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		790D92D7546564BD63D7CABE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8792157CB4F27FB949C035F /* PortLens.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		476D189EB32FE9F99FF8A19F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F45FF1CFE73352D744DA23E8 /* main.swift in Sources */,
+				14C7688237F75539EA61AC53 /* Core.swift in Sources */,
+				1708DC3AB74DDD1AC7313F74 /* Interface.swift in Sources */,
+				5FB38FE178F088FD087E4701 /* Tests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E326B218AEBEBA907AE0C64 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0218F26F92625C40AE68CF2F /* AppKit in Frameworks */,
+				3B8C7A3E782C86F51DC7EA86 /* SwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA59F554274090D69533820 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34A04005BCAF206EEC990BD9 /* PortLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C17D3B1C8361BBA0F2EADE71 /* Build configuration list for PortLens */;
+			buildPhases = (
+				476D189EB32FE9F99FF8A19F /* Sources */,
+				5E326B218AEBEBA907AE0C64 /* Frameworks */,
+				CEA59F554274090D69533820 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PortLens;
+			productName = PortLens;
+			productReference = A8792157CB4F27FB949C035F /* PortLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		244210E48437B6556980A702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = { 34A04005BCAF206EEC990BD9 = { CreatedOnToolsVersion = 26.2; }; };
+			};
+			buildConfigurationList = FE7D35AB85E7835091CD1DEC /* Build configuration list for project */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 8DEBBF7668F732AFF124FD72 /* PortLens */;
+			productRefGroup = 790D92D7546564BD63D7CABE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				34A04005BCAF206EEC990BD9 /* PortLens */,
+			);
+		};
+		E586200450788E9EA81D4522 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		43586A4F374F07061EB4E7FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		FE7D35AB85E7835091CD1DEC /* Build configuration list for project */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E586200450788E9EA81D4522 /* Debug */,
+				43586A4F374F07061EB4E7FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		424A3BAB71C650ACF3FDE12D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = local.portlens.desktop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			};
+			name = Debug;
+		};
+		1CFF90221C0F3A73B8244A5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = local.portlens.desktop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			};
+			name = Release;
+		};
+		C17D3B1C8361BBA0F2EADE71 /* Build configuration list for target */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				424A3BAB71C650ACF3FDE12D /* Debug */,
+				1CFF90221C0F3A73B8244A5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}

@@ -1,0 +1,7 @@
+# Xcode 本地状态和编译产物
+.DS_Store
+DerivedData/
+build/
+PortLens.app/
+xcuserdata/
+*.xcuserstate
