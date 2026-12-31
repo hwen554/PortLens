@@ -1,6 +1,6 @@
 # PortLens 0.1
 
-一个原生 macOS 菜单栏 TCP 监听端口查看工具，使用 SwiftUI + AppKit，无第三方运行依赖
+一个原生 macOS 菜单栏 TCP 监听端口查看工具，使用 SwiftUI + AppKit，无第三方运行依赖 
 
 ## 使用
 
