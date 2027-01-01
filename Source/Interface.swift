@@ -368,14 +368,18 @@ private struct ScopeSelector: View {
             GeometryReader { geometry in
                 RoundedRectangle(cornerRadius: 10)
                     .fill(.white)
-                    .shadow(color: PortTheme.blue.opacity(0.10), radius: 4, y: 2)
+                    .overlay {
+                        RoundedRectangle(cornerRadius: 10)
+                            .strokeBorder(PortTheme.blue.opacity(0.18), lineWidth: 1)
+                    }
+                    .shadow(color: PortTheme.ink.opacity(0.08), radius: 3, y: 1)
                     .frame(width: geometry.size.width / 3)
                     .offset(x: geometry.size.width / 3 * CGFloat(selection))
                     .animation(reduceMotion ? nil : .smooth(duration: 0.24, extraBounce: 0), value: selection)
             }.allowsHitTesting(false)
         }
         .padding(4)
-        .background(PortTheme.blue.opacity(0.065), in: RoundedRectangle(cornerRadius: 14))
+        .background(PortTheme.ink.opacity(0.05), in: RoundedRectangle(cornerRadius: 14))
         .onMoveCommand { direction in
             switch direction {
             case .left: selection = max(0, selection - 1)
