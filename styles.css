@@ -130,11 +130,7 @@ p { text-wrap: pretty; }
 
 .hero h1 > span { display: block; white-space: nowrap; }
 
-.port-number {
-  color: var(--accent);
-  font: 720 0.96em var(--mono);
-  letter-spacing: -0.095em;
-}
+.hero-emphasis { color: var(--accent); }
 
 .hero-description {
   max-width: 24rem;
