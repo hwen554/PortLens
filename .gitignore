@@ -3,5 +3,6 @@
 DerivedData/
 build/
 PortLens.app/
+BoxCat.app/
 xcuserdata/
 *.xcuserstate

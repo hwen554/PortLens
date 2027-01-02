@@ -4,6 +4,26 @@
 	classes = {};
 	objectVersion = 56;
 	objects = {
+		AAF220000000000000000001 /* Brand.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Brand.swift;
+			sourceTree = "<group>";
+		};
+		AAF220000000000000000002 /* Brand.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = AAF220000000000000000001 /* Brand.swift */;
+		};
+		AAF220000000000000000003 /* AppIcon.icns */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = image.icns;
+			path = Resources/AppIcon.icns;
+			sourceTree = "<group>";
+		};
+		AAF220000000000000000004 /* AppIcon.icns in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = AAF220000000000000000003 /* AppIcon.icns */;
+		};
 		F45FF1CFE73352D744DA23E8 /* main.swift in Sources */ = {
 			isa = PBXBuildFile;
 			fileRef = CF4BB7B0C75DFABFD1209459 /* main.swift */;
@@ -62,11 +82,11 @@
 			path = build.sh;
 			sourceTree = "<group>";
 		};
-		A8792157CB4F27FB949C035F /* PortLens.app */ = {
+		A8792157CB4F27FB949C035F /* BoxCat.app */ = {
 			isa = PBXFileReference;
 			explicitFileType = wrapper.application;
 			includeInIndex = 0;
-			path = PortLens.app;
+			path = BoxCat.app;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
 		CFFD01A5A12A78F7056A8DFF /* AppKit.framework */ = {
@@ -96,6 +116,7 @@
 			children = (
 				C490E01D86CDEDBE2B316743 /* Source */,
 				CEB4C0D50A9C80C9E9BD66EB /* Info.plist */,
+				AAF220000000000000000003 /* AppIcon.icns */,
 				1F3792DA32A6D6CF66E9C3D6 /* README.md */,
 				3F4812092ED1AA4F2EAD6DF8 /* build.sh */,
 				CCE7432D04C9D2CD7445CBFF /* Frameworks */,
@@ -110,6 +131,7 @@
 				598F79C02DF9F67E570D681F /* Core.swift */,
 				AAB0F704235FD8C82719A471 /* Interface.swift */,
 				8106062A30866AEF5504C968 /* Tests.swift */,
+				AAF220000000000000000001 /* Brand.swift */,
 			);
 			path = Source;
 			sourceTree = "<group>";
@@ -126,7 +148,7 @@
 		790D92D7546564BD63D7CABE /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A8792157CB4F27FB949C035F /* PortLens.app */,
+				A8792157CB4F27FB949C035F /* BoxCat.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -139,6 +161,7 @@
 				14C7688237F75539EA61AC53 /* Core.swift in Sources */,
 				1708DC3AB74DDD1AC7313F74 /* Interface.swift in Sources */,
 				5FB38FE178F088FD087E4701 /* Tests.swift in Sources */,
+				AAF220000000000000000002 /* Brand.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -155,6 +178,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AAF220000000000000000004 /* AppIcon.icns in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -171,8 +195,8 @@
 			dependencies = (
 			);
 			name = PortLens;
-			productName = PortLens;
-			productReference = A8792157CB4F27FB949C035F /* PortLens.app */;
+			productName = BoxCat;
+			productReference = A8792157CB4F27FB949C035F /* BoxCat.app */;
 			productType = "com.apple.product-type.application";
 		};
 		244210E48437B6556980A702 /* Project object */ = {
@@ -245,7 +269,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				PRODUCT_BUNDLE_IDENTIFIER = local.portlens.desktop;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = BoxCat;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 			};
 			name = Debug;
@@ -259,7 +283,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				PRODUCT_BUNDLE_IDENTIFIER = local.portlens.desktop;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = BoxCat;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 			};
 			name = Release;

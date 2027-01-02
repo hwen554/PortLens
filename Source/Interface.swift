@@ -95,6 +95,15 @@ private enum ScopeCopy {
 }
 
 struct PortPanel: View {
+    // 版本号来自当前运行的应用包，避免发版时单独维护底栏文案。
+    private static let versionLabel: String = {
+        let rawValue = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
+        guard let version = rawValue?.trimmingCharacters(in: .whitespacesAndNewlines), !version.isEmpty else {
+            return "版本未配置"
+        }
+        return "v\(version)"
+    }()
+
     @ObservedObject var store: PortStore
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var confirm = false
@@ -138,15 +147,10 @@ struct PortPanel: View {
                     Image(systemName: "chevron.left").font(.system(size: 16, weight: .medium)).frame(width: 16)
                 }.buttonStyle(SoftButtonStyle()).help("返回列表").accessibilityLabel("返回列表")
             } else {
-                Image(systemName: "network")
-                    .font(.system(size: 25, weight: .medium))
-                    .foregroundStyle(.white)
-                    .frame(width: 46, height: 46)
-                    .background(LinearGradient(colors: [Color(red: 0.31, green: 0.57, blue: 0.96), PortTheme.blue], startPoint: .topLeading, endPoint: .bottomTrailing), in: RoundedRectangle(cornerRadius: 14))
-                    .shadow(color: PortTheme.blue.opacity(0.16), radius: 8, y: 4)
+                PortBrandIcon(size: 46)
             }
             VStack(alignment: .leading, spacing: 5) {
-                Text("PortLens").font(.system(size: 22, weight: .semibold, design: .rounded))
+                Text(PortBrand.displayName).font(.system(size: 22, weight: .semibold, design: .rounded))
                 HStack(spacing: 6) {
                     Text("\(store.rows.count) 个监听端口")
                     Text("·")
@@ -328,9 +332,18 @@ struct PortPanel: View {
     }
     private var footer: some View {
         HStack(spacing: 8) {
-            Circle().fill(store.error == nil ? PortTheme.blue : PortTheme.amber).frame(width: 6, height: 6)
-            if let date = store.updated { Text(date, format: .dateTime.hour().minute().second()).monospacedDigit() }
-            else { Text("尚未刷新") }
+            HStack(alignment: .top, spacing: 8) {
+                Circle().fill(store.error == nil ? PortTheme.blue : PortTheme.amber)
+                    .frame(width: 6, height: 6).padding(.top, 4)
+                VStack(alignment: .leading, spacing: 2) {
+                    if let date = store.updated {
+                        Text(date, format: .dateTime.hour().minute().second()).monospacedDigit()
+                    } else {
+                        Text("尚未刷新")
+                    }
+                    Text(Self.versionLabel).font(.system(size: 10))
+                }
+            }
             Spacer()
             Toggle("自动刷新", isOn: $store.autoRefresh).toggleStyle(.switch).controlSize(.mini)
                 .frame(height: 40).help("面板打开时每 5 秒刷新")
@@ -464,10 +477,12 @@ private extension View {
     var timer: Timer?
     func applicationDidFinishLaunching(_ notification: Notification) {
         item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-        item.button?.image = NSImage(systemSymbolName: "network", accessibilityDescription: "PortLens 监听端口")?
-            .withSymbolConfiguration(.init(pointSize: 17, weight: .regular))
+        item.button?.image = PortBrand.menuImage()
+        if item.button?.image == nil {
+            item.button?.title = PortBrand.displayName
+            item.button?.toolTip = "菜单栏图标加载失败，点击文字仍可查看监听端口。"
+        } else { item.button?.toolTip = "\(PortBrand.displayName) · 查看 TCP 监听端口" }
         item.button?.target = self; item.button?.action = #selector(toggle)
-        item.button?.toolTip = "PortLens · 查看 TCP 监听端口"
         // 面板隐藏时不运行 lsof，避免持续后台扫描。
         timer = Timer.scheduledTimer(withTimeInterval: 5, repeats: true) { [weak self] _ in
             Task { @MainActor [weak self] in
@@ -483,7 +498,7 @@ private extension View {
         if CommandLine.arguments.contains("--window") {
             NSApp.setActivationPolicy(.regular)
             let window = NSWindow(contentRect: NSRect(origin: .zero, size: PortTheme.size), styleMask: [.titled, .closable, .miniaturizable], backing: .buffered, defer: false)
-            window.title = "PortLens"; window.isReleasedWhenClosed = false
+            window.title = PortBrand.displayName; window.isReleasedWhenClosed = false
             window.appearance = NSAppearance(named: .aqua)
             window.contentView = NSHostingView(rootView: PortPanel(store: store)); window.center(); window.makeKeyAndOrderFront(nil)
             self.window = window; NSApp.activate(ignoringOtherApps: true)

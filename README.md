@@ -1,12 +1,12 @@
-# PortLens 0.1
+# BoxCat
 
-一个原生 macOS 菜单栏 TCP 监听端口查看工具，使用 SwiftUI + AppKit，无第三方运行依赖
+BoxCat（原 PortLens）是一个原生 macOS 菜单栏 TCP 监听端口查看工具，使用 SwiftUI + AppKit，无第三方运行依赖
 
 ## 使用
 
 适用：Apple 芯片（arm64），macOS 14 或以上
 
-双击 `PortLens.app`，点击菜单栏的网络图标。也可以将应用拖到「应用程序」文件夹。
+从 [BoxCat 下载页](https://hwen554.github.io/PortLens/) 下载并解压 `BoxCat.app`，将它拖到「应用程序」，打开后点击菜单栏的 BoxCat 图标。
 这是本地构建、临时签名版本，未做 Apple 公证。当前构建已在本机启动验证。
 
 - 按端口、进程名称、PID、地址搜索。
@@ -44,16 +44,17 @@
 2. 顶部选择 `PortLens` 和 `My Mac`，按 `⌘R` 或点击左上角 ▶ 运行。
 3. 左侧展开 `Source` 即可编辑源码；按 `⌘.` 停止调试。
 
-只有一个 macOS App target，沿用原有四个 Swift 文件，没有额外框架、依赖或生成器。已配置本地运行签名，不需要先选择开发者团队。
+只有一个 macOS App target，没有额外框架、依赖或生成器。已配置本地运行签名，不需要先选择开发者团队。
 
 Xcode 的 Run scheme 默认附带 `--window`，会显示独立窗口和菜单栏图标，方便调试。若只想查看菜单栏模式，在 `Product → Scheme → Edit Scheme → Run → Arguments` 取消勾选 `--window`。普通双击构建出的 App 仍是菜单栏模式。
 
-运行前建议先退出之前手动打开的 PortLens，避免出现两个图标。Xcode 的编译产物在它管理的 DerivedData 中，不会覆盖根目录现成的 `PortLens.app`。
+运行前建议先退出之前手动打开的 BoxCat 或 PortLens，避免出现两个图标。Xcode 的编译产物在它管理的 DerivedData 中，不会覆盖根目录现成的 `BoxCat.app`。
 
 `Info.plist` 由 Xcode 与 `build.sh` 共用。这个工程仍是本地开发配置；本地运行签名不等于正式发行签名或公证。没有额外添加 XCTest target，继续使用现有 `--self-test`。
 
 ## 源码与构建
 
+- `Source/Brand.swift`：应用名称和菜单栏图标。
 - `Source/Core.swift`：命令执行、lsof 解析、进程详情、SIGTERM。
 - `Source/Interface.swift`：列表、搜索、筛选、详情、确认框、菜单栏与刷新。
 - `Source/Tests.swift`：自测与专用测试监听子进程。
@@ -63,9 +64,9 @@ Xcode 的 Run scheme 默认附带 `--window`，会显示独立窗口和菜单栏
 
 ```sh
 ./build.sh
-./PortLens.app/Contents/MacOS/PortLens --self-test
-./PortLens.app/Contents/MacOS/PortLens --scan-json
-open PortLens.app --args --window
+./BoxCat.app/Contents/MacOS/BoxCat --self-test
+./BoxCat.app/Contents/MacOS/BoxCat --scan-json
+open BoxCat.app --args --window
 ```
 
 `--window` 打开独立窗口方便检查；普通双击启动为菜单栏模式。
