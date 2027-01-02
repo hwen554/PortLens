@@ -4,6 +4,78 @@
 	classes = {};
 	objectVersion = 56;
 	objects = {
+        AAF11000000000000000000D /* Brand.swift */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = Brand.swift;
+            sourceTree = "<group>";
+        };
+        AAF11000000000000000000E /* Brand.swift in Sources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF11000000000000000000D;
+        };
+        AAF110000000000000000009 /* PortLensIcon.png */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = image.png;
+            path = Resources/PortLensIcon.png;
+            sourceTree = "<group>";
+        };
+        AAF11000000000000000000A /* PortLensIcon.png in Resources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF110000000000000000009;
+        };
+        AAF11000000000000000000B /* AppIcon.icns */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = image.icns;
+            path = Resources/AppIcon.icns;
+            sourceTree = "<group>";
+        };
+        AAF11000000000000000000C /* AppIcon.icns in Resources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF11000000000000000000B;
+        };
+        AAF110000000000000000007 /* Projects.swift */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = Projects.swift;
+            sourceTree = "<group>";
+        };
+        AAF110000000000000000008 /* Projects.swift in Sources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF110000000000000000007;
+        };
+        AAF110000000000000000005 /* Devicon-LICENSE.txt */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = text;
+            path = Resources/Devicon-LICENSE.txt;
+            sourceTree = "<group>";
+        };
+        AAF110000000000000000006 /* Devicon-LICENSE.txt in Resources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF110000000000000000005;
+        };
+
+        AAF110000000000000000001 /* Services.swift */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = Services.swift;
+            sourceTree = "<group>";
+        };
+        AAF110000000000000000002 /* Services.swift in Sources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF110000000000000000001;
+        };
+        AAF110000000000000000003 /* Redis.svg */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = image.svg;
+            path = Resources/Redis.svg;
+            sourceTree = "<group>";
+        };
+        AAF110000000000000000004 /* Redis.svg in Resources */ = {
+            isa = PBXBuildFile;
+            fileRef = AAF110000000000000000003;
+        };
+
 		F45FF1CFE73352D744DA23E8 /* main.swift in Sources */ = {
 			isa = PBXBuildFile;
 			fileRef = CF4BB7B0C75DFABFD1209459 /* main.swift */;
@@ -62,11 +134,11 @@
 			path = build.sh;
 			sourceTree = "<group>";
 		};
-		A8792157CB4F27FB949C035F /* PortLens.app */ = {
+		A8792157CB4F27FB949C035F /* BoxCat.app */ = {
 			isa = PBXFileReference;
 			explicitFileType = wrapper.application;
 			includeInIndex = 0;
-			path = PortLens.app;
+			path = BoxCat.app;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
 		CFFD01A5A12A78F7056A8DFF /* AppKit.framework */ = {
@@ -95,6 +167,10 @@
 			isa = PBXGroup;
 			children = (
 				C490E01D86CDEDBE2B316743 /* Source */,
+                AAF110000000000000000003 /* Redis.svg */,
+                AAF110000000000000000005 /* Devicon-LICENSE.txt */,
+                AAF110000000000000000009 /* PortLensIcon.png */,
+                AAF11000000000000000000B /* AppIcon.icns */,
 				CEB4C0D50A9C80C9E9BD66EB /* Info.plist */,
 				1F3792DA32A6D6CF66E9C3D6 /* README.md */,
 				3F4812092ED1AA4F2EAD6DF8 /* build.sh */,
@@ -109,6 +185,9 @@
 				CF4BB7B0C75DFABFD1209459 /* main.swift */,
 				598F79C02DF9F67E570D681F /* Core.swift */,
 				AAB0F704235FD8C82719A471 /* Interface.swift */,
+                AAF110000000000000000001 /* Services.swift */,
+                AAF110000000000000000007 /* Projects.swift */,
+                AAF11000000000000000000D /* Brand.swift */,
 				8106062A30866AEF5504C968 /* Tests.swift */,
 			);
 			path = Source;
@@ -126,7 +205,7 @@
 		790D92D7546564BD63D7CABE /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A8792157CB4F27FB949C035F /* PortLens.app */,
+				A8792157CB4F27FB949C035F /* BoxCat.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -138,6 +217,9 @@
 				F45FF1CFE73352D744DA23E8 /* main.swift in Sources */,
 				14C7688237F75539EA61AC53 /* Core.swift in Sources */,
 				1708DC3AB74DDD1AC7313F74 /* Interface.swift in Sources */,
+                AAF110000000000000000002 /* Services.swift in Sources */,
+                AAF110000000000000000008 /* Projects.swift in Sources */,
+                AAF11000000000000000000E /* Brand.swift in Sources */,
 				5FB38FE178F088FD087E4701 /* Tests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -155,6 +237,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+                AAF110000000000000000004 /* Redis.svg in Resources */,
+                AAF110000000000000000006 /* Devicon-LICENSE.txt in Resources */,
+                AAF11000000000000000000A /* PortLensIcon.png in Resources */,
+                AAF11000000000000000000C /* AppIcon.icns in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -171,8 +257,8 @@
 			dependencies = (
 			);
 			name = PortLens;
-			productName = PortLens;
-			productReference = A8792157CB4F27FB949C035F /* PortLens.app */;
+			productName = BoxCat;
+			productReference = A8792157CB4F27FB949C035F /* BoxCat.app */;
 			productType = "com.apple.product-type.application";
 		};
 		244210E48437B6556980A702 /* Project object */ = {
@@ -245,7 +331,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				PRODUCT_BUNDLE_IDENTIFIER = local.portlens.desktop;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = BoxCat;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 			};
 			name = Debug;
@@ -259,7 +345,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				PRODUCT_BUNDLE_IDENTIFIER = local.portlens.desktop;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = BoxCat;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 			};
 			name = Release;
